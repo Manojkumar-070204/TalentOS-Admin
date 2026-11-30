@@ -14,7 +14,9 @@ import {
   Settings,
   ArrowRight,
   Landmark,
-  X
+  X,
+  UserPlus,
+  CreditCard
 } from "lucide-react";
 
 import talentosCap from "../../assets/dashboard/talentos-cap.png";
@@ -30,6 +32,8 @@ const navigationItems = [
   { label: "Courses", icon: ClipboardList },
   { label: "Batches", icon: BriefcaseBusiness },
   { label: "Attendance", icon: CalendarCheck },
+  { label: "Pending Registrations", icon: UserPlus },
+  { label: "Payments", icon: CreditCard },
   { label: "Examinations", icon: BookOpenCheck },
   { label: "Results", icon: Award },
   { label: "Fees & Billing", icon: Receipt },

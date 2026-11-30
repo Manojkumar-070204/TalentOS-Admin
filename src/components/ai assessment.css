@@ -1,0 +1,2925 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  color-scheme: light;
+  font-family: "Inter", Arial, sans-serif;
+  color: #101d45;
+  background: #f7f8ff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --navy: #071d4d;
+  --blue: #245bea;
+  --line: #e5e9f5;
+  --muted: #64708d;
+  --text: #101d45;
+  --text-h: #101d45;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+body {
+  min-width: 320px;
+  color: #101d45;
+  background: #f7f8ff;
+  overflow-x: hidden;
+  overflow-y: auto;
+  font-style: normal;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  font-style: normal;
+}
+
+button {
+  cursor: pointer;
+}
+
+.assessment .ai-dashboard {
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  color: #101d45;
+  background: #f8f9ff;
+}
+
+.assessment .ai-main {
+  min-width: 0;
+  width: 100%;
+  margin-left: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.assessment .page-content {
+  width: 100%;
+  max-width: 2260px;
+  margin: 0 auto;
+  padding: 15px 22px 26px;
+  min-width: 0;
+}
+
+.assessment .hero-banner {
+  min-height: 168px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  border-radius: 14px;
+  color: #fff;
+  padding: 20px 28px 20px 18px;
+  background:
+    radial-gradient(ellipse at 17% 50%, rgba(28, 128, 255, 0.45) 0%, transparent 32%),
+    radial-gradient(ellipse at 76% 45%, #184dc9 0%, transparent 38%),
+    linear-gradient(100deg, #041d66 0%, #072984 48%, #0d44ba 100%);
+  box-shadow: 0 6px 16px rgba(24, 58, 142, 0.16);
+}
+
+.assessment .hero-banner::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 540px;
+  height: 540px;
+  right: -95px;
+  top: -155px;
+  border-radius: 50%;
+  background: linear-gradient(165deg, rgba(35, 108, 245, 0.48) 0%, rgba(16, 66, 184, 0.25) 100%);
+  border: 1px solid rgba(114, 186, 255, 0.22);
+}
+
+.assessment .hero-chip {
+  width: 224px;
+  flex: 0 0 224px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.assessment .hero-copy {
+  position: relative;
+  z-index: 2;
+  margin-left: 12px;
+  padding-left: 24px;
+  max-width: min(550px, calc(100% - 570px));
+  text-align: left;
+}
+
+.assessment .hero-copy h1 {
+  font-size: clamp(24px, 2.15vw, 35px);
+  margin: 0 0 8px;
+  letter-spacing: -0.7px;
+  line-height: 1.18;
+  font-weight: 800;
+  color: #ffffff;
+  text-align: left;
+}
+
+.assessment .hero-copy p {
+  font-size: clamp(13px, 1.05vw, 17px);
+  line-height: 1.5;
+  margin: 0;
+  color: #eaf2ff;
+  text-align: left;
+}
+
+.assessment .hero-glow {
+  position: absolute;
+  z-index: -1;
+  right: 80px;
+  bottom: -120px;
+  width: 420px;
+  height: 240px;
+  border-radius: 50%;
+  background: #2374ff;
+  filter: blur(55px);
+  opacity: 0.35;
+}
+
+.assessment .chip-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.assessment .chip-hero .chip-svg {
+  width: 245px;
+  height: 158px;
+  display: block;
+}
+
+.assessment .chip-small .chip-svg {
+  width: 176px;
+  height: 166px;
+  display: block;
+}
+
+.assessment .robot-art {
+  position: absolute;
+  right: 12px;
+  bottom: 0;
+  width: 375px;
+  height: 174px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.assessment .robot-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.assessment .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 16px 0 19px;
+  width: 100%;
+  min-width: 0;
+}
+
+.assessment .stat-card {
+  min-height: 97px;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 15px 18px;
+  border: 1px solid #e7eaf5;
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 3px 8px rgba(28, 50, 110, 0.07);
+}
+
+.assessment .stat-meta {
+  min-width: 0;
+  text-align: left;
+}
+
+.assessment .stat-icon {
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  font-size: 32px;
+}
+
+.assessment .stat-icon.blue,
+.assessment .quick-icon.blue {
+  color: #2460ed;
+  background: #e6efff;
+}
+
+.assessment .stat-icon.green,
+.assessment .quick-icon.green {
+  color: #159c61;
+  background: #e6f7ef;
+}
+
+.assessment .stat-icon.orange,
+.assessment .quick-icon.orange {
+  color: #efa51b;
+  background: #fff2dc;
+}
+
+.assessment .stat-icon.purple,
+.assessment .quick-icon.purple {
+  color: #7c4de8;
+  background: #f0eaff;
+}
+
+.assessment .stat-card p {
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: #28365e;
+  font-weight: 500;
+  text-align: left;
+}
+
+.assessment .stat-card strong {
+  display: block;
+  font-size: clamp(20px, 1.6vw, 28px);
+  letter-spacing: -0.5px;
+  color: #0d1c48;
+  text-align: left;
+}
+
+.assessment .feature-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.13fr) minmax(0, 0.97fr);
+  gap: 17px;
+  width: 100%;
+  min-width: 0;
+}
+
+.assessment .panel-card {
+  min-width: 0;
+  border: 1px solid #e4e8f3;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 3px 9px rgba(26, 48, 104, 0.06);
+  overflow: hidden;
+  text-align: left;
+}
+
+.assessment .active-assessment {
+  min-height: 333px;
+  display: flex;
+  flex-direction: column;
+}
+
+.assessment .panel-heading {
+  min-height: 51px;
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+}
+
+.assessment .active-heading {
+  gap: 14px;
+  flex-wrap: wrap;
+  color: #ffffff;
+  background: linear-gradient(100deg, #1651e8, #2466f5);
+}
+
+.assessment .active-heading h2,
+.assessment .active-heading h2 span,
+.assessment .active-heading h2 i,
+.assessment .active-heading-icon {
+  color: #ffffff;
+}
+
+.assessment .panel-heading h2,
+.assessment .section-heading h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 750;
+  letter-spacing: -0.4px;
+  color: #101d45;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+}
+
+.assessment .live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  color: #08773f;
+  background: #bcefd1;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.assessment .live-pill i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #149b56;
+}
+
+.assessment .active-body {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 23px 8px;
+  flex: 1;
+}
+
+.assessment .quiz-art {
+  width: 212px;
+  height: 156px;
+  flex: 0 0 212px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.assessment .quiz-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.assessment .quiz-details {
+  min-width: 0;
+  flex: 1;
+  text-align: left;
+}
+
+.assessment .quiz-details h3 {
+  font-size: 18px;
+  margin: 0 0 6px;
+  color: #111e48;
+  text-align: left;
+}
+
+.assessment .quiz-subtitle {
+  margin: 0 0 12px;
+  color: #5c6681;
+  font-size: 12px;
+  text-align: left;
+}
+
+.assessment .quiz-subtitle span {
+  margin: 0 6px;
+}
+
+.assessment .quiz-details ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.assessment .quiz-details li {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  font-size: 13px;
+  color: #172447;
+  line-height: 1.38;
+  text-align: left;
+}
+
+.assessment .quiz-details li i {
+  width: 17px;
+  color: #536da9;
+  font-size: 15px;
+  flex-shrink: 0;
+  align-self: center;
+}
+
+.assessment .quiz-details li b {
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.assessment .quiz-meta-value {
+  min-width: 0;
+}
+
+.assessment .progress-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 4px 26px 11px;
+  font-size: 13px;
+  color: #101d45;
+}
+
+.assessment .progress-row > b {
+  white-space: nowrap;
+  text-align: left;
+}
+
+.assessment .progress-track {
+  flex: 1;
+  min-width: 60px;
+  height: 10px;
+  border-radius: 12px;
+  background: #e9edfa;
+  overflow: hidden;
+}
+
+.assessment .progress-track span {
+  display: block;
+  width: 60%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #3475f4, #2058e8);
+}
+
+.assessment .progress-row strong {
+  font-size: 12px;
+}
+
+.assessment .primary-button {
+  border: 0;
+  color: #fff;
+  border-radius: 9px;
+  background: linear-gradient(100deg, #2b66f0, #2055e4);
+  font-weight: 700;
+  box-shadow: 0 4px 9px rgba(34, 88, 226, 0.14);
+}
+
+.assessment .continue-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: min(320px, calc(100% - 48px));
+  padding: 11px 18px;
+  margin: 0 auto 14px;
+  font-size: 13px;
+}
+
+.assessment .continue-button i {
+  font-size: 16px;
+}
+
+.assessment .create-card {
+  min-height: 333px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 20px 22px;
+  background: linear-gradient(130deg, #f2f5ff, #fbfcff);
+}
+
+.assessment .create-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  position: relative;
+  z-index: 2;
+  text-align: left;
+}
+
+.assessment .create-card h2 {
+  margin: 0 0 10px;
+  font-size: 19px;
+  font-weight: 800;
+  color: #101d43;
+  display: flex;
+  align-items: center;
+  text-align: left;
+}
+
+.assessment .sparkle {
+  color: #2868f4;
+  font-size: 24px;
+  margin-right: 7px;
+  flex-shrink: 0;
+}
+
+.assessment .create-card p {
+  max-width: 390px;
+  margin: 0 0 17px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #253457;
+  text-align: left;
+}
+
+.assessment .create-ai {
+  width: min(100%, 355px);
+  height: 58px;
+  font-size: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.assessment .create-ai span {
+  font-size: 22px;
+  margin-right: 8px;
+}
+
+.assessment .or-divider {
+  width: min(100%, 355px);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 15px 0;
+  color: #1c294f;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.assessment .or-divider span {
+  height: 1px;
+  flex: 1;
+  background: #dce2f1;
+}
+
+.assessment .outline-button {
+  width: min(100%, 355px);
+  height: 47px;
+  border: 1px solid #5573c7;
+  border-radius: 8px;
+  color: #1a397f;
+  background: rgba(255, 255, 255, 0.72);
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.assessment .outline-button i {
+  margin-right: 9px;
+  color: #2763e9;
+}
+
+.assessment .create-chip {
+  position: relative;
+  flex: 0 0 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.assessment .bottom-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.72fr);
+  gap: 17px;
+  margin-top: 17px;
+  align-items: stretch;
+  width: 100%;
+  min-width: 0;
+}
+
+.assessment .recent-card,
+.assessment .quick-card {
+  min-height: 230px;
+  display: flex;
+  flex-direction: column;
+}
+
+.assessment .section-heading {
+  min-height: 51px;
+  padding: 0 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid #e8ebf4;
+  flex-shrink: 0;
+}
+
+.assessment .section-heading h2 {
+  font-size: 16px;
+}
+
+.assessment .section-heading h2 i {
+  color: #2864ec;
+  margin-right: 2px;
+  font-size: 18px;
+}
+
+.assessment .section-heading > button {
+  border: 0;
+  background: transparent;
+  color: #1554df;
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.assessment .section-heading > button i {
+  margin-left: 5px;
+}
+
+.assessment .table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  flex: 1;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+th {
+  background: #f1f4fc;
+  color: #101e46;
+  font-size: 12px;
+  font-weight: 750;
+  padding: 12px 13px;
+  text-align: left;
+}
+
+td {
+  padding: 11px 13px;
+  border-bottom: 1px solid #edf0f7;
+  color: #152344;
+  font-size: 12px;
+  text-align: left;
+}
+
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.assessment-name {
+  font-weight: 600;
+}
+
+.assessment .status-pill {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 18px;
+  color: #087943;
+  background: #ddf6e8;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.assessment .view-button {
+  width: 34px;
+  height: 28px;
+  border: 1px solid #e0e6f4;
+  border-radius: 16px;
+  color: #1856d9;
+  background: #fff;
+}
+
+.assessment .quick-heading {
+  border-bottom: 0;
+}
+
+.assessment .quick-heading h2 i {
+  color: #f4b51e;
+}
+
+.assessment .quick-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 6px 14px 14px;
+}
+
+.assessment .quick-link {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 12px;
+  border: 1px solid #e9edf6;
+  border-radius: 12px;
+  background: #fff;
+  text-align: left;
+  box-shadow: 0 2px 6px rgba(25, 46, 95, 0.04);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.assessment .quick-link:hover {
+  border-color: #b8cafa;
+  background: #fbfcff;
+}
+
+.assessment .quick-icon {
+  width: 45px;
+  height: 45px;
+  flex: 0 0 45px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  font-size: 22px;
+}
+
+.assessment .quick-copy {
+  min-width: 0;
+  text-align: left;
+}
+
+.assessment .quick-link b,
+.assessment .quick-link small {
+  display: block;
+  text-align: left;
+}
+
+.assessment .quick-link b {
+  color: #14234a;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.assessment .quick-link small {
+  margin-top: 3px;
+  color: #64708c;
+  font-size: 10px;
+  line-height: 1.3;
+}
+
+.assessment .modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(6, 20, 58, 0.52);
+  backdrop-filter: blur(3px);
+}
+
+.assessment .modal-card {
+  width: min(540px, 100%);
+  max-height: calc(100vh - 32px);
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  color: #101d45;
+  border: 1px solid #dce3f5;
+  border-radius: 16px;
+  box-shadow: 0 22px 55px rgba(10, 26, 72, 0.25);
+  overflow: hidden;
+  text-align: left;
+}
+
+.assessment .modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 20px;
+  color: #ffffff;
+  background: linear-gradient(100deg, #0a2678, #2461ec);
+}
+
+.assessment .modal-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.assessment .modal-badge-icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.assessment .modal-header h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.assessment .modal-header p {
+  margin: 3px 0 0;
+  font-size: 12px;
+  color: #dce8ff;
+}
+
+.assessment .modal-close {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+}
+
+.assessment .modal-body {
+  padding: 20px;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.assessment .popup-stack,
+.assessment .popup-form {
+  display: grid;
+  gap: 14px;
+}
+
+.assessment .popup-info-box {
+  padding: 13px 15px;
+  border-radius: 10px;
+  background: #f3f6ff;
+  border: 1px solid #dfe6f9;
+  display: grid;
+  gap: 4px;
+}
+
+.assessment .popup-info-box strong {
+  font-size: 14px;
+  color: #101d45;
+}
+
+.assessment .popup-info-box span {
+  font-size: 12px;
+  color: #5b688a;
+}
+
+.assessment .popup-progress-bar {
+  display: grid;
+  gap: 8px;
+}
+
+.assessment .popup-progress-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #273760;
+}
+
+.assessment .popup-form label {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1b2a52;
+}
+
+.assessment .popup-form input,
+.assessment .popup-form select {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #cfd8ef;
+  border-radius: 8px;
+  background: #f9faff;
+  color: #101d45;
+  font-size: 13px;
+}
+
+.assessment .popup-row-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.assessment .popup-btn {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.assessment .popup-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.assessment .popup-metric {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #e6ebf7;
+  background: #f9faff;
+  display: grid;
+  gap: 4px;
+}
+
+.assessment .popup-metric small {
+  font-size: 11px;
+  color: #627092;
+}
+
+.assessment .popup-metric strong {
+  font-size: 15px;
+  color: #101d45;
+}
+
+.assessment .popup-desc {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #27365e;
+}
+
+.assessment .plan-options {
+  display: grid;
+  gap: 10px;
+}
+
+.assessment .plan-tile {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #dce3f4;
+  background: #f9faff;
+  text-align: left;
+  display: grid;
+  gap: 3px;
+}
+
+.assessment .plan-tile.selected {
+  border-color: #2461ec;
+  background: #edf3ff;
+}
+
+.assessment .plan-tile strong {
+  font-size: 13px;
+  color: #101d45;
+}
+
+.assessment .plan-tile span {
+  font-size: 11px;
+  color: #56658a;
+}
+
+.assessment .popup-confirmation {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 13px;
+  border-radius: 10px;
+  background: #e6f8ee;
+  color: #097540;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.assessment .modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 12px 20px;
+  border-top: 1px solid #e8ecf6;
+  background: #fbfcff;
+}
+
+.assessment .modal-close-btn {
+  width: auto;
+  height: 36px;
+  padding: 0 18px;
+  font-size: 12px;
+}
+
+@media (min-width: 1800px) {
+  .assessment .page-content {
+    padding: 20px 30px 35px;
+    max-width: 2320px;
+  }
+
+  .assessment .hero-banner {
+    min-height: 192px;
+    padding: 24px 36px 24px 24px;
+  }
+
+  .assessment .hero-chip {
+    width: 266px;
+    flex-basis: 266px;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 285px;
+    height: 178px;
+  }
+
+  .assessment .hero-copy {
+    margin-left: 18px;
+    padding-left: 28px;
+    max-width: min(670px, calc(100% - 730px));
+  }
+
+  .assessment .robot-art {
+    transform: scale(1.16);
+    transform-origin: right bottom;
+    right: 28px;
+  }
+
+  .assessment .stats-grid {
+    gap: 20px;
+    margin: 20px 0 23px;
+  }
+
+  .assessment .stat-card {
+    min-height: 112px;
+    padding: 18px 24px;
+  }
+
+  .assessment .stat-icon {
+    width: 72px;
+    height: 72px;
+    flex-basis: 72px;
+  }
+
+  .assessment .feature-grid,
+.assessment .bottom-grid {
+    gap: 20px;
+  }
+
+  .assessment .active-assessment,
+.assessment .create-card {
+    min-height: 375px;
+  }
+
+  .assessment .active-body {
+    min-height: 225px;
+  }
+
+  .assessment .quiz-art {
+    transform: scale(1.08);
+  }
+
+  .assessment .quiz-details h3 {
+    font-size: 21px;
+  }
+
+  .assessment .quiz-details li {
+    font-size: 15px;
+  }
+
+  .assessment .create-card {
+    padding: 25px 26px;
+  }
+
+  .assessment .create-card h2 {
+    font-size: 22px;
+  }
+
+  .assessment .create-card p {
+    font-size: 15px;
+  }
+
+  .assessment .create-ai {
+    height: 64px;
+  }
+
+  .assessment .create-chip {
+    flex-basis: 205px;
+  }
+
+  .assessment .chip-small .chip-svg {
+    width: 200px;
+    height: 188px;
+  }
+
+  .assessment .recent-card,
+.assessment .quick-card {
+    min-height: 265px;
+  }
+
+  th,
+td {
+    font-size: 14px;
+    padding: 14px 16px;
+  }
+
+  .assessment .quick-link {
+    padding: 16px;
+  }
+
+  .assessment .quick-link b {
+    font-size: 14px;
+  }
+
+  .assessment .quick-link small {
+    font-size: 11px;
+  }
+}
+
+@media (min-width: 2400px) {
+  .assessment .page-content {
+    max-width: 2560px;
+    padding: 25px 38px 40px;
+  }
+
+  .assessment .hero-banner {
+    min-height: 222px;
+    padding: 30px 44px 30px 32px;
+  }
+
+  .assessment .hero-chip {
+    width: 310px;
+    flex-basis: 310px;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 335px;
+    height: 210px;
+  }
+
+  .assessment .hero-copy {
+    margin-left: 22px;
+    padding-left: 34px;
+    max-width: min(800px, calc(100% - 890px));
+  }
+
+  .assessment .hero-copy h1 {
+    font-size: 42px;
+  }
+
+  .assessment .hero-copy p {
+    font-size: 20px;
+  }
+
+  .assessment .robot-art {
+    transform: scale(1.36);
+    right: 45px;
+  }
+
+  .assessment .stats-grid {
+    margin: 24px 0 27px;
+  }
+
+  .assessment .stat-card {
+    min-height: 130px;
+    gap: 22px;
+  }
+
+  .assessment .stat-icon {
+    width: 82px;
+    height: 82px;
+    flex-basis: 82px;
+    font-size: 38px;
+  }
+
+  .assessment .stat-card p {
+    font-size: 15px;
+  }
+
+  .assessment .stat-card strong {
+    font-size: 31px;
+  }
+
+  .assessment .active-assessment,
+.assessment .create-card {
+    min-height: 420px;
+  }
+
+  .assessment .panel-heading {
+    min-height: 61px;
+  }
+
+  .assessment .panel-heading h2 {
+    font-size: 21px;
+  }
+
+  .assessment .active-body {
+    min-height: 255px;
+  }
+
+  .assessment .quiz-details h3 {
+    font-size: 24px;
+  }
+
+  .assessment .quiz-details li {
+    font-size: 17px;
+  }
+
+  .assessment .quiz-subtitle {
+    font-size: 14px;
+  }
+
+  .assessment .progress-row {
+    font-size: 15px;
+  }
+
+  .assessment .continue-button {
+    font-size: 15px;
+    padding: 14px 20px;
+  }
+
+  .assessment .create-card {
+    padding: 30px 32px;
+  }
+
+  .assessment .create-card h2 {
+    font-size: 25px;
+  }
+
+  .assessment .create-card p {
+    font-size: 17px;
+    max-width: 480px;
+  }
+
+  .assessment .create-ai {
+    width: min(100%, 430px);
+    height: 70px;
+    font-size: 20px;
+  }
+
+  .assessment .or-divider,
+.assessment .outline-button {
+    width: min(100%, 430px);
+  }
+
+  .assessment .outline-button {
+    height: 55px;
+    font-size: 15px;
+  }
+
+  .assessment .create-chip {
+    flex-basis: 235px;
+  }
+
+  .assessment .chip-small .chip-svg {
+    width: 230px;
+    height: 216px;
+  }
+
+  .assessment .bottom-grid {
+    margin-top: 22px;
+  }
+
+  .assessment .recent-card,
+.assessment .quick-card {
+    min-height: 300px;
+  }
+
+  .assessment .section-heading {
+    min-height: 62px;
+  }
+
+  .assessment .section-heading h2 {
+    font-size: 19px;
+  }
+
+  .assessment .section-heading > button {
+    font-size: 15px;
+  }
+
+  th,
+td {
+    font-size: 16px;
+    padding: 17px 19px;
+  }
+
+  .assessment .quick-grid {
+    gap: 15px;
+    padding: 8px 17px 17px;
+  }
+
+  .assessment .quick-link {
+    min-height: 85px;
+    gap: 13px;
+  }
+
+  .assessment .quick-icon {
+    width: 54px;
+    height: 54px;
+    flex-basis: 54px;
+    font-size: 25px;
+  }
+
+  .assessment .quick-link b {
+    font-size: 15px;
+  }
+
+  .assessment .quick-link small {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 1280px) {
+  .assessment .hero-chip {
+    width: 166px;
+    flex-basis: 166px;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 180px;
+    height: 122px;
+  }
+
+  .assessment .hero-copy {
+    margin-left: 14px;
+    padding-left: 22px;
+    max-width: min(375px, calc(100% - 460px));
+  }
+
+  .assessment .robot-art {
+    right: -12px;
+    transform: scale(0.84);
+    transform-origin: right bottom;
+  }
+}
+
+@media (max-width: 1100px) {
+  .assessment .page-content {
+    padding: 14px;
+  }
+
+  .assessment .hero-chip {
+    width: 140px;
+    flex-basis: 140px;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 152px;
+    height: 106px;
+  }
+
+  .assessment .hero-copy {
+    margin-left: 12px;
+    padding-left: 20px;
+    max-width: min(325px, calc(100% - 420px));
+  }
+
+  .assessment .robot-art {
+    right: -18px;
+    transform: scale(0.72);
+    transform-origin: right bottom;
+  }
+
+  .assessment .stats-grid {
+    gap: 10px;
+  }
+
+  .assessment .stat-card {
+    gap: 11px;
+    padding: 12px;
+  }
+
+  .assessment .stat-icon {
+    width: 52px;
+    height: 52px;
+    flex-basis: 52px;
+    font-size: 26px;
+  }
+
+  .assessment .stat-card p {
+    font-size: 11px;
+  }
+
+  .assessment .stat-card strong {
+    font-size: 21px;
+  }
+
+  .assessment .feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .assessment .active-body {
+    gap: 8px;
+    padding: 14px 12px 8px;
+  }
+
+  .assessment .quiz-art {
+    width: 142px;
+    flex-basis: 142px;
+    transform: scale(0.9);
+  }
+
+  .assessment .quiz-details li {
+    font-size: 11px;
+    gap: 5px;
+  }
+
+  .assessment .quiz-details h3 {
+    font-size: 15px;
+  }
+
+  .assessment .create-card {
+    padding: 18px 16px;
+    gap: 10px;
+  }
+
+  .assessment .create-chip {
+    flex-basis: 132px;
+  }
+
+  .assessment .chip-small .chip-svg {
+    width: 132px;
+    height: 126px;
+  }
+
+  .assessment .bottom-grid {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.82fr);
+    gap: 14px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .assessment .page-content {
+    padding: 14px 16px 24px;
+  }
+
+  .assessment .hero-banner {
+    min-height: 162px;
+    padding: 18px 20px 18px 14px;
+  }
+
+  .assessment .hero-chip {
+    width: 126px;
+    flex-basis: 126px;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 138px;
+    height: 98px;
+  }
+
+  .assessment .hero-copy {
+    margin-left: 16px;
+    padding-left: 26px;
+    max-width: min(460px, calc(100% - 430px));
+  }
+
+  .assessment .hero-copy h1 {
+    font-size: 26px;
+  }
+
+  .assessment .hero-copy p {
+    font-size: 13.5px;
+    line-height: 1.45;
+  }
+
+  .assessment .robot-art {
+    right: -22px;
+    transform: scale(0.7);
+    transform-origin: right bottom;
+  }
+
+  .assessment .stats-grid {
+    gap: 10px;
+    margin: 14px 0 16px;
+  }
+
+  .assessment .stat-card {
+    min-height: 88px;
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .assessment .stat-icon {
+    width: 48px;
+    height: 48px;
+    flex-basis: 48px;
+    font-size: 24px;
+  }
+
+  .assessment .stat-card strong {
+    font-size: 20px;
+  }
+
+  .assessment .feature-grid {
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.92fr);
+    gap: 14px;
+  }
+
+  .assessment .active-assessment,
+.assessment .create-card {
+    min-height: 325px;
+  }
+
+  .assessment .active-body {
+    padding: 14px 12px 8px;
+    gap: 8px;
+  }
+
+  .assessment .quiz-art {
+    width: 112px;
+    height: 104px;
+    flex-basis: 112px;
+    transform: none;
+  }
+
+  .assessment .quiz-details h3 {
+    font-size: 14.5px;
+  }
+
+  .assessment .quiz-details ul {
+    gap: 6px;
+  }
+
+  .assessment .quiz-details li {
+    font-size: 11px;
+    gap: 5px;
+  }
+
+  .assessment .quiz-details li i {
+    width: 14px;
+    font-size: 13px;
+  }
+
+  .assessment .create-card {
+    padding: 16px 14px;
+    gap: 8px;
+  }
+
+  .assessment .create-card h2 {
+    font-size: 17px;
+  }
+
+  .assessment .create-ai {
+    height: 50px;
+    font-size: 15px;
+  }
+
+  .assessment .create-chip {
+    flex-basis: 116px;
+  }
+
+  .assessment .chip-small .chip-svg {
+    width: 116px;
+    height: 110px;
+  }
+
+  .assessment .bottom-grid {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.82fr);
+    gap: 14px;
+    margin-top: 14px;
+  }
+
+  .assessment .recent-card,
+.assessment .quick-card {
+    min-height: 218px;
+  }
+
+  .assessment .section-heading {
+    min-height: 46px;
+    padding: 0 14px;
+  }
+
+  .assessment .section-heading h2 {
+    font-size: 15px;
+  }
+
+  .assessment .section-heading > button {
+    font-size: 12px;
+  }
+
+  th,
+td {
+    font-size: 11.5px;
+    padding: 10px 9px;
+  }
+
+  .assessment .status-pill {
+    padding: 4px 9px;
+    font-size: 10.5px;
+  }
+
+  .assessment .quick-grid {
+    gap: 9px;
+    padding: 6px 12px 12px;
+  }
+
+  .assessment .quick-link {
+    padding: 10px;
+    gap: 9px;
+  }
+
+  .assessment .quick-icon {
+    width: 38px;
+    height: 38px;
+    flex-basis: 38px;
+    font-size: 18px;
+    border-radius: 10px;
+  }
+
+  .assessment .quick-link b {
+    font-size: 11px;
+  }
+
+  .assessment .quick-link small {
+    font-size: 9.5px;
+  }
+}
+
+@media (max-width: 900px) {
+  .assessment .bottom-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .assessment .page-content {
+    padding: 14px 16px 24px;
+  }
+
+  .assessment .hero-banner {
+    min-height: 164px;
+    padding: 18px;
+  }
+
+  .assessment .hero-chip {
+    width: 120px;
+    flex-basis: 120px;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 140px;
+    height: 100px;
+  }
+
+  .assessment .hero-copy {
+    max-width: none;
+    flex: 1;
+    margin-left: 6px;
+    padding-left: 16px;
+  }
+
+  .assessment .hero-copy h1 {
+    font-size: 25px;
+  }
+
+  .assessment .hero-copy p {
+    font-size: 13px;
+  }
+
+  .assessment .robot-art {
+    opacity: 0.26;
+    right: -36px;
+    transform: scale(0.76);
+    transform-origin: right bottom;
+  }
+
+  .assessment .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 14px 0;
+  }
+
+  .assessment .stat-card {
+    min-height: 86px;
+    padding: 12px 14px;
+    gap: 12px;
+  }
+
+  .assessment .stat-icon {
+    width: 48px;
+    height: 48px;
+    flex-basis: 48px;
+    font-size: 24px;
+  }
+
+  .assessment .feature-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .assessment .active-assessment,
+.assessment .create-card {
+    min-height: auto;
+  }
+
+  .assessment .panel-heading {
+    min-height: 48px;
+    padding: 0 15px;
+  }
+
+  .assessment .panel-heading h2 {
+    font-size: 16px;
+  }
+
+  .assessment .active-body {
+    padding: 20px 24px 12px;
+    gap: 22px;
+  }
+
+  .assessment .quiz-art {
+    width: 175px;
+    height: 138px;
+    flex-basis: 175px;
+  }
+
+  .assessment .quiz-details h3 {
+    font-size: 17px;
+  }
+
+  .assessment .quiz-details ul {
+    grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr);
+    grid-auto-flow: column;
+    grid-template-rows: repeat(2, auto);
+    gap: 8px 16px;
+  }
+
+  .assessment .quiz-details li {
+    font-size: 12.5px;
+  }
+
+  .assessment .continue-button {
+    width: calc(100% - 48px);
+  }
+
+  .assessment .create-card {
+    padding: 22px 24px;
+    gap: 24px;
+  }
+
+  .assessment .create-card p {
+    max-width: 100%;
+  }
+
+  .assessment .create-ai,
+.assessment .or-divider,
+.assessment .outline-button {
+    width: 100%;
+  }
+
+  .assessment .create-chip {
+    flex-basis: 175px;
+  }
+
+  .assessment .chip-small .chip-svg {
+    width: 175px;
+    height: 165px;
+  }
+
+  .assessment .bottom-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    margin-top: 14px;
+  }
+
+  .assessment .quick-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    padding: 6px 12px 12px;
+  }
+}
+
+@media (max-width: 760px) {
+  .assessment .page-content {
+    padding: 12px;
+  }
+
+  .assessment .hero-banner {
+    min-height: 155px;
+    padding: 16px 14px;
+  }
+
+  .assessment .hero-chip {
+    width: 96px;
+    flex-basis: 96px;
+    margin-left: -10px;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 124px;
+    height: 90px;
+  }
+
+  .assessment .hero-copy {
+    margin-left: 4px;
+    padding-left: 12px;
+  }
+
+  .assessment .hero-copy h1 {
+    font-size: 22px;
+  }
+
+  .assessment .hero-copy p {
+    font-size: 12px;
+  }
+
+  .assessment .desktop-break {
+    display: none;
+  }
+
+  .assessment .robot-art {
+    opacity: 0.22;
+    right: -65px;
+    transform: scale(0.72);
+    transform-origin: right bottom;
+  }
+
+  .assessment .stats-grid {
+    gap: 9px;
+    margin: 12px 0;
+  }
+
+  .assessment .stat-card {
+    min-height: 76px;
+    padding: 10px;
+    gap: 9px;
+    border-radius: 10px;
+  }
+
+  .assessment .stat-icon {
+    width: 43px;
+    height: 43px;
+    flex-basis: 43px;
+    border-radius: 12px;
+    font-size: 22px;
+  }
+
+  .assessment .stat-card p {
+    font-size: 10px;
+    margin-bottom: 4px;
+  }
+
+  .assessment .stat-card strong {
+    font-size: 19px;
+  }
+
+  .assessment .feature-grid {
+    gap: 12px;
+  }
+
+  .assessment .panel-heading {
+    min-height: 46px;
+    padding: 0 13px;
+  }
+
+  .assessment .panel-heading h2 {
+    font-size: 15px;
+  }
+
+  .assessment .live-pill {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+
+  .assessment .active-body {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .assessment .quiz-art {
+    width: 118px;
+    height: 110px;
+    flex-basis: 118px;
+  }
+
+  .assessment .quiz-details h3 {
+    font-size: 14px;
+  }
+
+  .assessment .quiz-subtitle {
+    font-size: 10px;
+    margin-bottom: 9px;
+  }
+
+  .assessment .quiz-details ul {
+    gap: 7px;
+  }
+
+  .assessment .quiz-details li {
+    font-size: 10px;
+    line-height: 1.3;
+  }
+
+  .assessment .quiz-details li i {
+    font-size: 12px;
+    width: 13px;
+  }
+
+  .assessment .progress-row {
+    padding: 2px 13px 10px;
+    gap: 8px;
+    font-size: 11px;
+  }
+
+  .assessment .progress-track {
+    height: 8px;
+  }
+
+  .assessment .continue-button {
+    width: calc(100% - 26px);
+    margin-bottom: 12px;
+    padding: 10px;
+  }
+
+  .assessment .create-card {
+    padding: 16px 14px;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .assessment .create-card h2 {
+    font-size: 17px;
+  }
+
+  .assessment .create-card p {
+    max-width: 100%;
+    font-size: 12px;
+    margin-bottom: 14px;
+  }
+
+  .assessment .create-ai {
+    width: 100%;
+    height: 48px;
+    font-size: 14.5px;
+  }
+
+  .assessment .or-divider,
+.assessment .outline-button {
+    width: 100%;
+  }
+
+  .assessment .create-chip {
+    flex: 0 0 108px;
+  }
+
+  .assessment .chip-small .chip-svg {
+    width: 108px;
+    height: 102px;
+  }
+
+  .assessment .bottom-grid {
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .assessment .recent-card,
+.assessment .quick-card {
+    min-height: auto;
+  }
+
+  .assessment .section-heading {
+    min-height: 46px;
+    padding: 0 12px;
+  }
+
+  .assessment .section-heading h2 {
+    font-size: 14px;
+  }
+
+  .assessment .section-heading > button {
+    font-size: 11px;
+  }
+
+  th,
+td {
+    font-size: 10px;
+    padding: 10px 8px;
+  }
+
+  .assessment .quick-grid {
+    gap: 8px;
+    padding: 6px 10px 10px;
+  }
+
+  .assessment .quick-link {
+    padding: 9px 8px;
+    gap: 8px;
+  }
+
+  .assessment .quick-icon {
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+    font-size: 18px;
+    border-radius: 9px;
+  }
+
+  .assessment .quick-link b {
+    font-size: 10.5px;
+  }
+
+  .assessment .quick-link small {
+    font-size: 8.5px;
+  }
+
+  .assessment .popup-row-2,
+.assessment .popup-metrics-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .assessment .quiz-details ul {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-flow: row;
+    grid-template-rows: none;
+    gap: 7px;
+  }
+}
+
+@media (max-width: 390px) {
+  .assessment .hero-chip {
+    width: 74px;
+    flex-basis: 74px;
+    margin-left: -14px;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 98px;
+    height: 72px;
+  }
+
+  .assessment .hero-copy {
+    margin-left: 2px;
+    padding-left: 10px;
+  }
+
+  .assessment .hero-copy h1 {
+    font-size: 19px;
+  }
+
+  .assessment .hero-copy p {
+    font-size: 11px;
+  }
+
+  .assessment .active-body {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .assessment .quiz-art {
+    width: 110px;
+    height: 82px;
+    flex-basis: auto;
+  }
+
+  .assessment .quiz-details h3 {
+    font-size: 13.5px;
+  }
+
+  .assessment .quiz-details li {
+    font-size: 10px;
+  }
+
+  .assessment .create-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .assessment .create-chip {
+    align-self: center;
+    flex: none;
+  }
+
+  .assessment .chip-small .chip-svg {
+    width: 96px;
+    height: 92px;
+  }
+
+  .assessment .stat-card {
+    gap: 7px;
+  }
+
+  .assessment .stat-icon {
+    width: 37px;
+    height: 37px;
+    flex-basis: 37px;
+    font-size: 19px;
+  }
+
+  .assessment .stat-card p {
+    font-size: 9px;
+  }
+
+  .assessment .stat-card strong {
+    font-size: 17px;
+  }
+
+  .assessment .quick-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+}
+/* Responsive fixes for AI Assessment banner and statistic cards */
+.assessment .hero-banner,
+.assessment .stats-grid,
+.assessment .stat-card {
+  min-width: 0;
+}
+
+.assessment .hero-copy {
+  min-width: 0;
+  max-width: none;
+}
+
+.assessment .stat-card {
+  overflow: hidden;
+}
+
+.assessment .stat-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 1100px) {
+  .assessment .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .assessment .stat-card {
+    min-height: 88px;
+    padding: 12px 14px;
+    gap: 12px;
+  }
+
+  .assessment .stat-card p,
+  .assessment .stat-card strong {
+    overflow-wrap: anywhere;
+  }
+
+  .assessment .hero-banner {
+    min-height: 150px;
+  }
+
+  .assessment .hero-chip {
+    flex: 0 0 118px;
+    width: 118px;
+  }
+
+  .assessment .hero-copy {
+    flex: 1 1 0;
+    margin: 0;
+    padding: 0 10px;
+  }
+
+  .assessment .robot-art {
+    width: 280px;
+    height: 140px;
+    right: -28px;
+    transform: none;
+    opacity: 0.3;
+  }
+}
+
+@media (max-width: 760px) {
+  .assessment .page-content {
+    padding: 12px;
+  }
+
+  .assessment .hero-banner {
+    min-height: 138px;
+    padding: 14px 12px;
+  }
+
+  .assessment .hero-chip {
+    flex: 0 0 82px;
+    width: 82px;
+    margin: 0;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 100px;
+    height: 80px;
+  }
+
+  .assessment .hero-copy {
+    flex: 1 1 auto;
+    margin: 0;
+    padding: 0 6px;
+  }
+
+  .assessment .hero-copy h1 {
+    font-size: clamp(18px, 4vw, 23px);
+    margin-bottom: 6px;
+  }
+
+  .assessment .hero-copy p {
+    font-size: 11.5px;
+    line-height: 1.4;
+  }
+
+  .assessment .robot-art {
+    width: 210px;
+    height: 118px;
+    right: -45px;
+    opacity: 0.18;
+  }
+
+  .assessment .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 12px 0;
+  }
+
+  .assessment .stat-card {
+    min-height: 92px;
+    padding: 10px;
+    gap: 9px;
+    align-items: center;
+  }
+
+  .assessment .stat-icon {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+  }
+
+  .assessment .stat-card p {
+    font-size: 10.5px;
+    line-height: 1.3;
+    margin-bottom: 4px;
+  }
+
+  .assessment .stat-card strong {
+    font-size: 18px;
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 420px) {
+  .assessment .hero-banner {
+    min-height: 126px;
+    padding: 12px 8px;
+  }
+
+  .assessment .hero-chip {
+    flex-basis: 66px;
+    width: 66px;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 82px;
+    height: 68px;
+  }
+
+  .assessment .hero-copy {
+    padding-left: 4px;
+  }
+
+  .assessment .hero-copy h1 {
+    font-size: 17px;
+  }
+
+  .assessment .hero-copy p {
+    font-size: 10px;
+  }
+
+  .assessment .robot-art {
+    right: -65px;
+    opacity: 0.13;
+  }
+
+  .assessment .stats-grid {
+    gap: 8px;
+  }
+
+  .assessment .stat-card {
+    min-height: 82px;
+    padding: 8px;
+    gap: 7px;
+  }
+
+  .assessment .stat-icon {
+    flex-basis: 36px;
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+    border-radius: 10px;
+  }
+
+  .assessment .stat-card p {
+    font-size: 9.5px;
+  }
+
+  .assessment .stat-card strong {
+    font-size: 16px;
+  }
+}
+
+
+
+.assessment .hero-banner {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  min-height: 178px;
+  padding: 18px 24px;
+  gap: 0;
+}
+
+.assessment .hero-chip {
+  flex: 0 0 180px;
+  width: 180px;
+  min-width: 0;
+}
+
+.assessment .chip-hero .chip-svg {
+  width: 190px;
+  max-width: 100%;
+  height: auto;
+}
+
+.assessment .hero-copy {
+  flex: 1 1 auto;
+  width: auto;
+  max-width: 520px;
+  min-width: 0;
+  margin-left: 12px;
+  padding-left: 10px;
+  z-index: 3;
+}
+
+.assessment .hero-copy h1 {
+  font-size: clamp(25px, 2.2vw, 36px);
+  line-height: 1.2;
+}
+
+.assessment .hero-copy p {
+  font-size: clamp(13px, 1.15vw, 17px);
+  line-height: 1.5;
+}
+
+.assessment .robot-art {
+  width: 300px;
+  max-width: 35%;
+  height: 100%;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+.assessment .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+}
+
+.assessment .stat-card {
+  min-width: 0;
+  width: 100%;
+  min-height: 96px;
+  padding: 14px;
+  gap: 12px;
+}
+
+.assessment .stat-icon {
+  flex: 0 0 56px;
+  width: 56px;
+  height: 56px;
+}
+
+.assessment .stat-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.assessment .stat-card p {
+  font-size: 12px;
+  line-height: 1.4;
+  overflow-wrap: break-word;
+}
+
+.assessment .stat-card strong {
+  font-size: clamp(19px, 1.6vw, 26px);
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+  .assessment .page-content {
+    padding: 14px;
+  }
+
+  .assessment .hero-banner {
+    min-height: 205px;
+    padding: 18px 16px;
+  }
+
+  .assessment .hero-chip {
+    flex: 0 0 155px;
+    width: 155px;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 165px;
+    height: auto;
+  }
+
+  .assessment .hero-copy {
+    flex: 1 1 auto;
+    max-width: 440px;
+    margin-left: 8px;
+    padding-left: 8px;
+  }
+
+  .assessment .hero-copy h1 {
+    font-size: clamp(24px, 3vw, 32px);
+  }
+
+  .assessment .hero-copy p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .assessment .robot-art {
+    width: 260px;
+    max-width: 38%;
+    height: 100%;
+    right: -8px;
+    opacity: 0.45;
+  }
+
+  .assessment .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .assessment .stat-card {
+    min-height: 108px;
+    padding: 16px;
+    gap: 14px;
+  }
+
+  .assessment .stat-icon {
+    width: 62px;
+    height: 62px;
+    flex: 0 0 62px;
+  }
+
+  .assessment .stat-card p {
+    font-size: 13px;
+  }
+
+  .assessment .stat-card strong {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 767px) {
+
+  .assessment .page-content {
+    padding: 10px;
+  }
+
+  .assessment .hero-banner {
+    min-height: 195px;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 15px 10px;
+    gap: 0;
+    border-radius: 14px;
+  }
+
+  .assessment .hero-chip {
+    flex: 0 0 125px;
+    width: 125px;
+    min-width: 0;
+    z-index: 2;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 130px;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .assessment .hero-copy {
+    flex: 1 1 auto;
+    width: auto;
+    max-width: none;
+    min-width: 0;
+    margin: 0;
+    padding: 0 4px;
+    z-index: 3;
+  }
+
+  .assessment .hero-copy h1 {
+    font-size: clamp(20px, 5.5vw, 26px);
+    line-height: 1.2;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+  }
+
+  .assessment .hero-copy p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .assessment .robot-art {
+    position: absolute;
+    width: 210px;
+    max-width: 48%;
+    height: 150px;
+    right: -25px;
+    bottom: 0;
+    z-index: 1;
+    opacity: 0.35;
+  }
+
+  .assessment .stats-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    margin: 12px 0 16px;
+    width: 100%;
+  }
+
+  .assessment .stat-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 92px;
+    padding: 14px;
+    gap: 14px;
+  }
+
+  .assessment .stat-icon {
+    width: 58px;
+    height: 58px;
+    flex: 0 0 58px;
+    font-size: 27px;
+    border-radius: 14px;
+  }
+
+  .assessment .stat-meta {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .assessment .stat-card p {
+    font-size: 13px;
+    line-height: 1.4;
+    margin-bottom: 4px;
+  }
+
+  .assessment .stat-card strong {
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .assessment .hero-banner {
+    min-height: 180px;
+    padding: 12px 6px;
+  }
+
+  .assessment .hero-chip {
+    flex: 0 0 108px;
+    width: 108px;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 112px;
+  }
+
+  .assessment .hero-copy {
+    padding-left: 3px;
+    padding-right: 2px;
+  }
+
+  .assessment .hero-copy h1 {
+    font-size: 20px;
+    margin-bottom: 6px;
+  }
+
+  .assessment .hero-copy p {
+    font-size: 11px;
+    line-height: 1.45;
+  }
+
+  .assessment .robot-art {
+    width: 175px;
+    max-width: 44%;
+    height: 130px;
+    right: -25px;
+    opacity: 0.28;
+  }
+
+  .assessment .stats-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .assessment .stat-card {
+    min-height: 85px;
+    padding: 12px;
+  }
+
+  .assessment .stat-icon {
+    flex: 0 0 52px;
+    width: 52px;
+    height: 52px;
+  }
+
+  .assessment .stat-card p {
+    font-size: 12px;
+  }
+
+  .assessment .stat-card strong {
+    font-size: 21px;
+  }
+}
+
+
+
+
+.assessment .hero-banner {
+  width: 100% !important;
+  min-height: 177px !important;
+  height: 177px !important;
+  padding: 15px 20px !important;
+  display: flex !important;
+  align-items: center !important;
+  position: relative !important;
+  overflow: hidden !important;
+  border-radius: 15px !important;
+}
+
+.assessment .hero-chip {
+  width: 180px !important;
+  flex: 0 0 180px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.assessment .chip-hero .chip-svg {
+  width: 160px !important;
+  height: 145px !important;
+  object-fit: contain !important;
+}
+
+.assessment .hero-copy {
+  position: relative !important;
+  z-index: 3 !important;
+  margin-left: 20px !important;
+  padding-left: 0 !important;
+  width: 42% !important;
+  max-width: 480px !important;
+  text-align: left !important;
+}
+
+.assessment .hero-copy h1 {
+  font-size: clamp(23px, 2.5vw, 29px) !important;
+  line-height: 1.2 !important;
+  margin-bottom: 7px !important;
+  font-weight: 800 !important;
+}
+
+.assessment .hero-copy p {
+  font-size: clamp(13px, 1.2vw, 16px) !important;
+  line-height: 1.45 !important;
+}
+
+.assessment .robot-art {
+  position: absolute !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 250px !important;
+  height: 175px !important;
+  z-index: 2 !important;
+}
+
+.assessment .robot-svg {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+
+@media (min-width: 1400px) {
+  .assessment .hero-banner {
+    height: 177px !important;
+  }
+
+  .assessment .hero-chip {
+    width: 180px !important;
+    flex-basis: 180px !important;
+  }
+
+  .assessment .robot-art {
+    width: 280px !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .assessment .hero-banner {
+    height: 160px !important;
+    min-height: 160px !important;
+  }
+
+  .assessment .hero-chip {
+    width: 145px !important;
+    flex-basis: 145px !important;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 135px !important;
+  }
+
+  .assessment .hero-copy {
+    margin-left: 10px !important;
+    width: 45% !important;
+  }
+
+  .assessment .robot-art {
+    width: 210px !important;
+    height: 155px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .assessment .hero-banner {
+    height: 145px !important;
+    min-height: 145px !important;
+    padding: 10px !important;
+  }
+
+  .assessment .hero-chip {
+    width: 105px !important;
+    flex-basis: 105px !important;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 100px !important;
+    height: 115px !important;
+  }
+
+  .assessment .hero-copy {
+    margin-left: 5px !important;
+    width: 48% !important;
+  }
+
+  .assessment .hero-copy h1 {
+    font-size: 20px !important;
+  }
+
+  .assessment .hero-copy p {
+    font-size: 11px !important;
+  }
+
+  .assessment .robot-art {
+    width: 145px !important;
+    height: 125px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .assessment .hero-banner {
+    height: 125px !important;
+    min-height: 125px !important;
+    padding: 8px !important;
+  }
+
+  .assessment .hero-chip {
+    width: 75px !important;
+    flex-basis: 75px !important;
+  }
+
+  .assessment .chip-hero .chip-svg {
+    width: 75px !important;
+    height: 95px !important;
+  }
+
+  .assessment .hero-copy {
+    margin-left: 5px !important;
+    width: 53% !important;
+  }
+
+  .assessment .hero-copy h1 {
+    font-size: 16px !important;
+    letter-spacing: -0.4px !important;
+  }
+
+  .assessment .hero-copy p {
+    font-size: 9px !important;
+    line-height: 1.35 !important;
+  }
+
+  .assessment .robot-art {
+    width: 100px !important;
+    height: 100px !important;
+    right: -8px !important;
+  }
+}
+
+
+
+@media (min-width: 769px) {
+  .assessment .hero-banner {
+    position: relative !important;
+    overflow: hidden !important;
+  }
+
+  .assessment .hero-copy {
+    position: absolute !important;
+    left: clamp(145px, 18%, 215px) !important;
+    right: auto !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: min(45%, 470px) !important;
+    max-width: 470px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    z-index: 5 !important;
+  }
+
+  .assessment .hero-copy h1 {
+    font-size: clamp(23px, 2.4vw, 29px) !important;
+    line-height: 1.2 !important;
+    margin: 0 0 8px !important;
+  }
+
+  .assessment .hero-copy p {
+    font-size: clamp(12px, 1.2vw, 16px) !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .assessment .hero-copy {
+    left: 18% !important;
+    width: 43% !important;
+    max-width: 390px !important;
+  }
+
+  .assessment .hero-copy h1 {
+    font-size: 24px !important;
+  }
+
+  .assessment .hero-copy p {
+    font-size: 13px !important;
+    line-height: 1.45 !important;
+  }
+
+  .assessment .robot-art {
+    width: 175px !important;
+    height: 145px !important;
+    right: 0 !important;
+  }
+}
+
+
+
+@media (min-width: 769px) {
+  .assessment .hero-copy {
+    left: calc(clamp(145px, 18%, 215px) + 14px) !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .assessment .hero-copy {
+    left: calc(23% + 14px) !important;
+  }
+}
+
+
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .assessment .hero-copy {
+    left: calc(-15% + 5px) !important;
+    margin-left: 0 !important;
+  }
+}

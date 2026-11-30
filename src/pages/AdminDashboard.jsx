@@ -45,6 +45,8 @@ import Institute from "../components/Institute";
 import Instituteprofile from "../components/admin/Instituteprofile";
 import Course from "../components/Course";
 import Attendance from "../components/attendance";
+import PendingRegistration from "../components/admin/Pending Registration";
+import Payment from "../components/admin/payment";
 import AcademicBatchesPage from "../components/admin/Batches";
 import campusBanner from "../assets/dashboard/campus-banner.png";
 import instituteCampus from "../assets/dashboard/institute-campus.png";
@@ -737,6 +739,10 @@ function AdminDashboard({ onLogout }) {
           <AcademicBatchesPage />
         ) : activePage === "Attendance" ? (
           <Attendance />
+        ) : activePage === "Pending Registrations" ? (
+          <PendingRegistration />
+        ) : activePage === "Payments" ? (
+          <Payment />
         ) : (
           <>
         <section className="welcome-banner">

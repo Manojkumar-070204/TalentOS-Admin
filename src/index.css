@@ -4315,3 +4315,116 @@ button {
   -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
   box-shadow: 0 0 0 1000px #ffffff inset !important;
 }
+
+
+
+input,
+textarea,
+select {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+
+input:focus,
+input:active,
+textarea:focus,
+textarea:active,
+select:focus,
+select:active {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+
+.input-group input,
+.register-field .input-group input,
+.register-select {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background-image: none !important;
+}
+
+
+.input-group input:focus,
+.input-group input:active,
+.register-field input:focus,
+.register-field input:active {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.input-group,
+.register-field .input-group {
+  outline: none !important;
+}
+
+.input-group::before,
+.input-group::after,
+.register-field .input-group::before,
+.register-field .input-group::after {
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-text-fill-color: #102e70 !important;
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+  box-shadow: 0 0 0 1000px #ffffff inset !important;
+}
+
+
+input,
+select,
+textarea {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.password-toggle {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+
+
+.sidebar-navigation .sidebar-link:nth-child(2):hover,
+.sidebar-navigation .sidebar-link:nth-child(2).active,
+.sidebar-navigation .sidebar-link:nth-child(2):focus {
+  background: #3478f6 !important;
+  color: #ffffff !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+}
+
+.sidebar-navigation .sidebar-link:nth-child(2):hover svg,
+.sidebar-navigation .sidebar-link:nth-child(2).active svg {
+  color: #ffffff !important;
+}
+
+
+
+.sidebar-navigation .sidebar-link:nth-child(2):hover {
+  background: rgba(255, 255, 255, 0.10) !important;
+  color: #ffffff !important;
+}
+
+.sidebar-navigation .sidebar-link:nth-child(2).active {
+  background: #3478f6 !important;
+  color: #ffffff !important;
+}
+
+.sidebar-navigation .sidebar-link:nth-child(2):focus {
+  outline: none !important;
+}
+
+.sidebar-navigation .sidebar-link:nth-child(2):hover svg,
+.sidebar-navigation .sidebar-link:nth-child(2).active svg {
+  color: #ffffff !important;
+}

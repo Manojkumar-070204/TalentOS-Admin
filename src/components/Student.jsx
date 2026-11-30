@@ -1,5 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import './Student.css';
+import AIAssessment from './ai assessment';
+import ResumeCreator from './admin/Resumecreator';
 import capImg from '../assets/images/cap.png';
 import rocketImg from '../assets/images/rocket.png';
 import campusImg from '../assets/images/campus.png';
@@ -145,8 +147,19 @@ export default function Student({ user, onLogout }) {
       )
     },
     {
-      id: 'Resume Builder',
-      label: 'Resume Builder',
+      id: 'AI Assessment',
+      label: 'AI Assessment',
+      icon: (
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M9 12l2 2 4-4" />
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 3v2M21 12h-2M12 21v-2M3 12h2" />
+        </svg>
+      )
+    },
+    {
+      id: 'AI Resume Creator',
+      label: 'AI Resume Creator',
       icon: (
         <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <rect x="3" y="4" width="18" height="16" rx="2" />
@@ -206,6 +219,35 @@ export default function Student({ user, onLogout }) {
 
   return (
     <div className="talentos-dashboard">
+    <style>{`
+      .talentos-dashboard .sidebar-menu {
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+      }
+      .talentos-dashboard .sidebar-menu-item {
+        width: 100% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        box-sizing: border-box !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-start !important;
+        gap: 12px !important;
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+      }
+      .talentos-dashboard .sidebar-menu-item .menu-icon {
+        flex: 0 0 20px !important;
+        width: 20px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+      }
+      .talentos-dashboard .sidebar-menu-item .menu-label {
+        text-align: left !important;
+        flex: 1 1 auto !important;
+      }
+    `}</style>
 
       <div
         className={`sidebar-backdrop ${mobileMenuOpen ? 'open' : ''}`}
@@ -539,6 +581,11 @@ export default function Student({ user, onLogout }) {
         </header>
 
 
+        {activeNav === 'AI Assessment' ? (
+          <AIAssessment />
+        ) : activeNav === 'AI Resume Creator' ? (
+          <ResumeCreator />
+        ) : (
         <div className="dashboard-content">
 
           <section className="hero-banner">
@@ -978,7 +1025,7 @@ export default function Student({ user, onLogout }) {
               <div className="reference-services-heading"><span className="reference-heading-icon violet"><svg viewBox="0 0 24 24"><path d="M12 2l2.3 6.1L21 10l-6.7 2.1L12 19l-2.3-6.9L3 10l6.7-1.9zM19 16l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></svg></span><h3>Career &amp; AI Intelligence</h3><span className="reference-heading-pill pink">TalentOS Hub</span></div>
               <div className="reference-service-list">
                 <button type="button" className="reference-service-row" onClick={() => setActiveNav('Dashboard')}><span className="reference-row-icon blue"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M8 6V4h8v2M8 12h.01M12 12h.01M16 12h.01M8 16h8"/></svg></span><span className="reference-row-copy"><strong>AI Tutor &amp; Mentor</strong><small>Personalized exam prep &amp; doubts resolver</small></span><span className="reference-status blue">24/7 AI</span></button>
-                <button type="button" className="reference-service-row" onClick={() => setActiveNav('Resume Builder')}><span className="reference-row-icon green"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M6 16c1-2 5-2 6 0M14 9h4M14 13h4"/></svg></span><span className="reference-row-copy"><strong>Smart Resume Builder</strong><small>Create ATS-friendly CVs verified by campus</small></span><span className="reference-status green">Ready</span></button>
+                <button type="button" className="reference-service-row" onClick={() => setActiveNav('AI Resume Creator')}><span className="reference-row-icon green"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M6 16c1-2 5-2 6 0M14 9h4M14 13h4"/></svg></span><span className="reference-row-copy"><strong>Smart Resume Builder</strong><small>Create ATS-friendly CVs verified by campus</small></span><span className="reference-status green">Ready</span></button>
                 <button type="button" className="reference-service-row" onClick={() => setActiveNav('Placement')}><span className="reference-row-icon pink"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M12 7v14M3 12h18"/></svg></span><span className="reference-row-copy"><strong>Placement &amp; Internships</strong><small>Explore campus recruiting drives and offers</small></span><span className="reference-status pink">Open Drives</span></button>
               </div>
             </div>
@@ -1050,6 +1097,7 @@ export default function Student({ user, onLogout }) {
             </div>
           </section>
         </div>
+        )}
       </main>
     </div>
   );
